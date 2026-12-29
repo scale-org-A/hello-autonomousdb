@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    oracleucp:
+      max-pool-size: 20
+      min-pool-size: 5
+    type: oracle.ucp.jdbc.PoolDataSource
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+springdoc:
+  swagger-ui:
+    use-root-path: true
